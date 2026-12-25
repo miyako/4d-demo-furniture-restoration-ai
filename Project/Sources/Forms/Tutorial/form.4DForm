@@ -1,0 +1,129 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 620,
+  "windowMinHeight": 440,
+  "windowMaxWidth": 620,
+  "windowMaxHeight": 440,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "colorScheme": "light",
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "Tutorial",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "menuBar": "Studio Menu",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "DialogBack": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 620,
+          "height": 440,
+          "fill": "#FFFEFC"
+        },
+        "DialogBand": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 620,
+          "height": 60,
+          "fill": "#2F231B"
+        },
+        "Heading": {
+          "type": "input",
+          "dataSource": "Form.heading",
+          "dataSourceTypeHint": "text",
+          "left": 20,
+          "top": 16,
+          "width": 580,
+          "height": 28,
+          "fontSize": 16,
+          "stroke": "#F3E8D6",
+          "fill": "#FFFEFC",
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "left",
+          "fontWeight": "bold",
+          "multiline": "no"
+        },
+        "StepText": {
+          "type": "input",
+          "dataSource": "Form.stepText",
+          "dataSourceTypeHint": "text",
+          "left": 24,
+          "top": 80,
+          "width": 572,
+          "height": 276,
+          "fontSize": 14,
+          "stroke": "#2B2118",
+          "fill": "#FFFEFC",
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "left",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "NextBtn": {
+          "type": "button",
+          "text": "Next →",
+          "left": 472,
+          "top": 380,
+          "width": 124,
+          "height": 36,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "fontWeight": "bold",
+          "method": "ObjectMethods/NextBtn.4dm"
+        },
+        "BackBtn": {
+          "type": "button",
+          "text": "← Back",
+          "left": 360,
+          "top": 380,
+          "width": 104,
+          "height": 36,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "method": "ObjectMethods/BackBtn.4dm"
+        },
+        "CloseBtn": {
+          "type": "button",
+          "text": "Close",
+          "left": 272,
+          "top": 380,
+          "width": 80,
+          "height": 36,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "method": "ObjectMethods/CloseBtn.4dm"
+        }
+      }
+    }
+  ]
+}

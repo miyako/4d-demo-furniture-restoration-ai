@@ -1,0 +1,62 @@
+{
+  "bars": [
+    {
+      "id": 1,
+      "name": "Studio Menu",
+      "items": [
+        {
+          "link": 32001
+        },
+        {
+          "link": 32002
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "link": 32001,
+      "title": "Studio",
+      "items": [
+        {
+          "title": "Tutorial",
+          "method": "TUT_Open"
+        },
+        {
+          "title": "(-",
+          "isSeparator": true
+        },
+        {
+          "title": "Quit",
+          "shortcutAccel": true,
+          "shortcutKey": "Q",
+          "action": "quit"
+        }
+      ]
+    },
+    {
+      "link": 32002,
+      "title": "Edit",
+      "items": [
+        {
+          "title": "Cut",
+          "shortcutAccel": true,
+          "shortcutKey": "X",
+          "action": "cut"
+        },
+        {
+          "title": "Copy",
+          "shortcutAccel": true,
+          "shortcutKey": "C",
+          "action": "copy"
+        },
+        {
+          "title": "Paste",
+          "shortcutAccel": true,
+          "shortcutKey": "V",
+          "action": "paste"
+        }
+      ]
+    }
+  ]
+}

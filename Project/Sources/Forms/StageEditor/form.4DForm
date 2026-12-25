@@ -1,0 +1,331 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 560,
+  "windowMinHeight": 470,
+  "windowMaxWidth": 560,
+  "windowMaxHeight": 470,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "colorScheme": "light",
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "Stage",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "menuBar": "Studio Menu",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "DialogBack": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 560,
+          "height": 470,
+          "fill": "#FFFEFC"
+        },
+        "DialogBand": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 560,
+          "height": 52,
+          "fill": "#2F231B"
+        },
+        "Heading": {
+          "type": "input",
+          "dataSource": "Form.heading",
+          "dataSourceTypeHint": "text",
+          "left": 20,
+          "top": 12,
+          "width": 520,
+          "height": 28,
+          "fontSize": 16,
+          "stroke": "#F3E8D6",
+          "fill": "#FFFEFC",
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "left",
+          "fontWeight": "bold",
+          "multiline": "no"
+        },
+        "LblStageName": {
+          "type": "text",
+          "text": "Stage name",
+          "left": 24,
+          "top": 68,
+          "width": 200,
+          "height": 16,
+          "fontSize": 11,
+          "stroke": "#6E6257",
+          "textAlign": "left",
+          "fontWeight": "bold"
+        },
+        "StageName": {
+          "type": "input",
+          "dataSource": "Form.stageName",
+          "dataSourceTypeHint": "text",
+          "left": 24,
+          "top": 86,
+          "width": 512,
+          "height": 30,
+          "fontSize": 13,
+          "stroke": "#2B2118",
+          "enterable": true,
+          "fill": "#FFFFFF",
+          "borderStyle": "solid",
+          "hideFocusRing": false,
+          "multiline": "no"
+        },
+        "LblMaterial": {
+          "type": "text",
+          "text": "Material (studio palette: Walnut, Oak, Rosewood, Mahogany, Cherry, Ash, Brass, Linen)",
+          "left": 24,
+          "top": 124,
+          "width": 512,
+          "height": 16,
+          "fontSize": 11,
+          "stroke": "#6E6257",
+          "textAlign": "left",
+          "fontWeight": "bold"
+        },
+        "MaterialLabel": {
+          "type": "input",
+          "dataSource": "Form.materialLabel",
+          "dataSourceTypeHint": "text",
+          "left": 24,
+          "top": 142,
+          "width": 512,
+          "height": 30,
+          "fontSize": 13,
+          "stroke": "#2B2118",
+          "enterable": true,
+          "fill": "#FFFFFF",
+          "borderStyle": "solid",
+          "hideFocusRing": false,
+          "multiline": "no"
+        },
+        "LblPlan": {
+          "type": "text",
+          "text": "Planned hours",
+          "left": 24,
+          "top": 182,
+          "width": 200,
+          "height": 16,
+          "fontSize": 11,
+          "stroke": "#6E6257",
+          "textAlign": "left",
+          "fontWeight": "bold"
+        },
+        "PlannedHours": {
+          "type": "input",
+          "dataSource": "Form.plannedHours",
+          "dataSourceTypeHint": "number",
+          "left": 24,
+          "top": 200,
+          "width": 160,
+          "height": 30,
+          "fontSize": 13,
+          "stroke": "#2B2118",
+          "enterable": true,
+          "fill": "#FFFFFF",
+          "borderStyle": "solid",
+          "hideFocusRing": false,
+          "multiline": "no"
+        },
+        "LblActual": {
+          "type": "text",
+          "text": "Actual hours",
+          "left": 208,
+          "top": 182,
+          "width": 200,
+          "height": 16,
+          "fontSize": 11,
+          "stroke": "#6E6257",
+          "textAlign": "left",
+          "fontWeight": "bold"
+        },
+        "ActualHours": {
+          "type": "input",
+          "dataSource": "Form.actualHours",
+          "dataSourceTypeHint": "number",
+          "left": 208,
+          "top": 200,
+          "width": 160,
+          "height": 30,
+          "fontSize": 13,
+          "stroke": "#2B2118",
+          "enterable": true,
+          "fill": "#FFFFFF",
+          "borderStyle": "solid",
+          "hideFocusRing": false,
+          "multiline": "no"
+        },
+        "LblStatus": {
+          "type": "text",
+          "text": "Status",
+          "left": 388,
+          "top": 182,
+          "width": 160,
+          "height": 16,
+          "fontSize": 11,
+          "stroke": "#6E6257",
+          "textAlign": "left",
+          "fontWeight": "bold"
+        },
+        "StatusLabel": {
+          "type": "input",
+          "dataSource": "Form.statusLabel",
+          "dataSourceTypeHint": "text",
+          "left": 388,
+          "top": 200,
+          "width": 148,
+          "height": 24,
+          "fontSize": 13,
+          "stroke": "#8C3B2E",
+          "fill": "#FFFEFC",
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "left",
+          "fontWeight": "bold",
+          "multiline": "no"
+        },
+        "StatusPlannedBtn": {
+          "type": "button",
+          "text": "Planned",
+          "left": 24,
+          "top": 248,
+          "width": 92,
+          "height": 30,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "method": "ObjectMethods/StatusPlannedBtn.4dm"
+        },
+        "StatusProgressBtn": {
+          "type": "button",
+          "text": "In progress",
+          "left": 124,
+          "top": 248,
+          "width": 110,
+          "height": 30,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "method": "ObjectMethods/StatusProgressBtn.4dm"
+        },
+        "StatusDoneBtn": {
+          "type": "button",
+          "text": "Done",
+          "left": 242,
+          "top": 248,
+          "width": 86,
+          "height": 30,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "method": "ObjectMethods/StatusDoneBtn.4dm"
+        },
+        "LblNote": {
+          "type": "text",
+          "text": "Note",
+          "left": 24,
+          "top": 290,
+          "width": 300,
+          "height": 16,
+          "fontSize": 11,
+          "stroke": "#6E6257",
+          "textAlign": "left",
+          "fontWeight": "bold"
+        },
+        "Note": {
+          "type": "input",
+          "dataSource": "Form.note",
+          "dataSourceTypeHint": "text",
+          "left": 24,
+          "top": 308,
+          "width": 512,
+          "height": 66,
+          "fontSize": 13,
+          "stroke": "#2B2118",
+          "enterable": true,
+          "fill": "#FFFFFF",
+          "borderStyle": "solid",
+          "hideFocusRing": false,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "ErrorText": {
+          "type": "input",
+          "dataSource": "Form.errorText",
+          "dataSourceTypeHint": "text",
+          "left": 24,
+          "top": 380,
+          "width": 512,
+          "height": 30,
+          "fontSize": 12,
+          "stroke": "#8C3B2E",
+          "fill": "#FFFEFC",
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "left",
+          "fontWeight": "bold",
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "SaveBtn": {
+          "type": "button",
+          "text": "Save stage",
+          "left": 376,
+          "top": 418,
+          "width": 160,
+          "height": 36,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "fontWeight": "bold",
+          "method": "ObjectMethods/SaveBtn.4dm"
+        },
+        "CancelBtn": {
+          "type": "button",
+          "text": "Cancel",
+          "left": 288,
+          "top": 418,
+          "width": 80,
+          "height": 36,
+          "fontSize": 12,
+          "events": [
+            "onClick"
+          ],
+          "style": "regular",
+          "stroke": "#2B2118",
+          "method": "ObjectMethods/CancelBtn.4dm"
+        }
+      }
+    }
+  ]
+}
