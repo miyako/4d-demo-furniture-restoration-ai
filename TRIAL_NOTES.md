@@ -101,7 +101,7 @@ Environment: 4D 21.3 LTS build 100719, macOS arm64, `tokenizedText: false`.
 - Local single-user data file; no multi-user or record locking beyond 4D's own.
 
 ## Outcome
-Status: **complete** for the scoped brief. Vertical slice implemented: intake
+Status: **complete** for the scoped brief. Committed on `main` (`277140b` app, `f44ca6b` QA helper; see `evidence/furniture-restoration/commit.txt` for the full list). Vertical slice implemented: intake
 with a frozen estimate, staged treatment plan on a chronological strip, record
 extra labour, original-estimate-vs-actual ledger with variance, before/after
 workbench with material palette, guided tour, seeded sample studio, persistence
