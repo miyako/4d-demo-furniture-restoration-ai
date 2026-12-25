@@ -40,3 +40,4 @@ Resources/*.lproj/syntax*.json
 /qa_result.json
 /qa_reopen.json
 /qa_seed.json
+/qa_accept.json
